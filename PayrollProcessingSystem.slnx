@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PayrollCalculator/PayrollCalculator.csproj" />
+  <Project Path="PayrollProcessingSystem/PayrollProcessingSystem.csproj" />
+</Solution>
